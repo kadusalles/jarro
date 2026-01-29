@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Audio Visualizer
+Comment=Start audio visualizer in fullscreen
+Exec=/home/kadusalles/Codiggo/Jarro/start.sh
+Path=/home/kadusalles/Codiggo/Jarro
+Terminal=false
+X-GNOME-Autostart-enabled=true

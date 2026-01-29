@@ -1,0 +1,15 @@
+[Unit]
+Description=Audio Visualizer Service
+After=network.target sound.target
+
+[Service]
+Type=simple
+User=kadusalles
+WorkingDirectory=/home/kadusalles/Codiggo/Jarro
+ExecStart=/home/kadusalles/Codiggo/Jarro/venv/bin/python main.py
+Restart=on-failure
+RestartSec=5
+Environment="PYTHONUNBUFFERED=1"
+
+[Install]
+WantedBy=multi-user.target
